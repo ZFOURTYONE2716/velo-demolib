@@ -1,0 +1,29 @@
+// velo-demolib: a tiny demo package for Velocode github: dependencies.
+// Pure Velocode, no natives. Consume from a project with:
+//   velocode add github:ZFOURTYONE2716/velo-demolib
+// then: import "pkg:velo-demolib"
+
+fn greet(name: Str) -> Str
+    return "hello, " + name + " (from velo-demolib)"
+
+fn double(n: Int) -> Int
+    return n * 2
+
+fn sum_all(xs: [Int]) -> Int
+    var total = 0
+    var i = 0
+    while i < len(xs)
+        total = total + xs[i]
+        i = i + 1
+    return total
+
+fn shout(s: Str) -> Str
+    var out = ""
+    var i = 0
+    while i < len(s)
+        var c = s[i]
+        if c >= 97 and c <= 122
+            c = c - 32
+        out = out + str_from_bytes(make_array(1, c))
+        i = i + 1
+    return out
