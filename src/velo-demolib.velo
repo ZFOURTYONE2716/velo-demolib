@@ -3,13 +3,13 @@
 //   velocode add github:ZFOURTYONE2716/velo-demolib
 // then: import "pkg:velo-demolib"
 
-fn greet(name: Str) -> Str
+dfn greet(name: Str) -> Str
     return "hello, " + name + " (from velo-demolib)"
 
-fn double(n: Int) -> Int
+dfn double(n: Int) -> Int
     return n * 2
 
-fn sum_all(xs: [Int]) -> Int
+dfn sum_all(xs: [Int]) -> Int
     var total = 0
     var i = 0
     while i < len(xs)
@@ -17,7 +17,7 @@ fn sum_all(xs: [Int]) -> Int
         i = i + 1
     return total
 
-fn shout(s: Str) -> Str
+dfn shout(s: Str) -> Str
     var out = ""
     var i = 0
     while i < len(s)
