@@ -1,6 +1,10 @@
 # velo-demolib
 
-A tiny demo package for [Velocode](https://github.com/ZFOURTYONE2716/velocode-dev)'s
+A tiny demo package for Velocity Coding Experience - a fast coding experience.
+
+Velocode is a native systems language that feels like a script: no {}, ;, main, or do/end; blocks are written with indentation. The goal is not just light syntax but velocity across the whole write-compile-run-edit-compile-run loop - fast to write, fast to compile, fast to run.
+
+This self-hosted compiler compiles itself in hundreds of milliseconds (under one second)
 `github:` dependency support. Pure Velocode, nothing to build.
 
 ## Use it
